@@ -1,0 +1,272 @@
+03/01/2024, 9:05 am - Arjun: Good morning everyone! 😊
+03/01/2024, 9:07 am - Priya: Morning Arjun! Ready for the semester?
+03/01/2024, 9:08 am - Rohit: Hey guys! Yeah can't wait 🎉
+03/01/2024, 9:10 am - Sneha: Good morning all! Hope everyone had a great break 😄
+03/01/2024, 9:12 am - Arjun: It was amazing, went to Goa with family 🌊🏖️
+03/01/2024, 9:15 am - Priya: Oh wow that sounds fun! I just stayed home and studied 📚
+03/01/2024, 9:18 am - Rohit: Nerd alert 😂😂
+03/01/2024, 9:20 am - Sneha: Lol Priya is always so dedicated
+03/01/2024, 9:25 am - Arjun: She will top the class again for sure
+03/01/2024, 9:30 am - Priya: Haha stop it guys 😅
+03/01/2024, 10:00 am - Rohit: Has anyone done the ML assignment yet?
+03/01/2024, 10:05 am - Arjun: Not yet, plan to start tonight
+03/01/2024, 10:07 am - Sneha: Me too, it looks tough
+03/01/2024, 10:10 am - Priya: I started yesterday. The neural network part is tricky
+03/01/2024, 10:15 am - Rohit: Can you share some hints? 😅
+03/01/2024, 10:17 am - Priya: Sure, will share notes in the evening
+03/01/2024, 10:20 am - Arjun: You're a lifesaver Priya 🙏
+03/01/2024, 11:00 am - Sneha: <Media omitted>
+03/01/2024, 11:02 am - Rohit: That meme is hilarious 😂😂😂
+03/01/2024, 11:05 am - Arjun: Totally relatable for exam season
+03/01/2024, 11:30 am - Sneha: Does anyone know if the library is open today?
+03/01/2024, 11:33 am - Priya: Yes it opens at 8am and closes at 8pm
+03/01/2024, 11:35 am - Rohit: Thanks! Heading there now
+03/01/2024, 12:00 pm - Arjun: Anyone want to grab lunch at the canteen?
+03/01/2024, 12:05 pm - Sneha: Sure! Give me 10 mins
+03/01/2024, 12:07 pm - Priya: I'll join too 😊
+03/01/2024, 12:10 pm - Rohit: Coming!
+03/01/2024, 2:00 pm - Arjun: That was a great lunch 🍱
+03/01/2024, 2:05 pm - Priya: Yeah the paneer was amazing today
+03/01/2024, 2:10 pm - Rohit: Agreed! Now back to studying 😭
+03/01/2024, 2:15 pm - Sneha: The struggle is real 😩
+03/01/2024, 3:00 pm - Arjun: Anyone watching the cricket match tonight? 🏏
+03/01/2024, 3:05 pm - Rohit: India vs Australia! Of course!
+03/01/2024, 3:07 pm - Sneha: Yes! India is going to win 🇮🇳
+03/01/2024, 3:10 pm - Priya: Not watching, need to finish the assignment
+03/01/2024, 3:12 pm - Arjun: You're missing out Priya 😔
+03/01/2024, 4:00 pm - Rohit: <Media omitted>
+03/01/2024, 4:05 pm - Sneha: That photo is stunning! Where is that?
+03/01/2024, 4:07 pm - Rohit: Sunset at Marine Drive 🌅
+03/01/2024, 4:10 am - Arjun: Beautiful!
+03/01/2024, 5:00 pm - Priya: Shared the ML notes link https://drive.google.com/file/notes-ml-chapter3
+03/01/2024, 5:05 pm - Arjun: Thank you so much Priya! 🙏🙏
+03/01/2024, 5:07 pm - Rohit: Legend!!
+03/01/2024, 5:10 pm - Sneha: You're the best Priya ❤️
+03/01/2024, 6:00 pm - Arjun: Started the assignment. The data preprocessing part is straightforward
+03/01/2024, 6:05 pm - Rohit: Yes but the model training is confusing me
+03/01/2024, 6:10 pm - Sneha: Same here, I keep getting accuracy 0.5
+03/01/2024, 6:12 pm - Priya: Check your train test split ratio and normalize your features
+03/01/2024, 6:15 pm - Rohit: Oh! I forgot to normalize. Thanks!
+03/01/2024, 7:00 pm - Arjun: INDIA IS WINNING 🏏🇮🇳🎉
+03/01/2024, 7:05 pm - Rohit: YESSSS! Virat is on fire today 🔥🔥
+03/01/2024, 7:10 pm - Sneha: Can't focus on assignment with this match going on 😂
+03/01/2024, 7:15 pm - Arjun: Same 😂😂
+03/01/2024, 8:00 pm - Rohit: India won! 🏆🎉🎊
+03/01/2024, 8:05 pm - Sneha: YESSSSS!!!! 🇮🇳🇮🇳🇮🇳
+03/01/2024, 8:07 pm - Arjun: What a match! Best day ever!
+03/01/2024, 8:10 pm - Priya: Congratulations! Now back to assignments everyone 😅
+03/01/2024, 8:15 pm - Rohit: Party pooper 😂 but yes you're right
+03/01/2024, 9:00 pm - Sneha: How is everyone's assignment going?
+03/01/2024, 9:05 pm - Arjun: About 60% done. The neural network part is taking forever
+03/01/2024, 9:07 pm - Rohit: 40% here. This is harder than I thought
+03/01/2024, 9:10 pm - Priya: I just submitted! Took me 6 hours total
+03/01/2024, 9:12 pm - Sneha: Wow Priya! Already done? Impressive 👏
+03/01/2024, 9:15 pm - Arjun: How do you do it?!? 😮
+03/01/2024, 9:17 pm - Priya: Start early and no distractions 😊
+03/01/2024, 10:00 pm - Rohit: Done! Finally submitted 🎉
+03/01/2024, 10:05 pm - Sneha: Just 2 more questions left for me
+03/01/2024, 10:10 pm - Arjun: Almost there for me too
+03/01/2024, 10:30 pm - Sneha: Submitted!! 🎊
+03/01/2024, 10:35 pm - Arjun: Done too! That was exhausting 😮‍💨
+03/01/2024, 10:40 pm - Rohit: Good night everyone! Sleep well 😴
+03/01/2024, 10:42 pm - Arjun: Night! 🌙
+03/01/2024, 10:43 pm - Sneha: Good night! 😴
+03/01/2024, 10:44 pm - Priya: Sleep well everyone! 🌙
+04/01/2024, 8:00 am - Arjun: Morning! Today's the data structures lecture, right?
+04/01/2024, 8:05 am - Rohit: Yes at 10am, Room 204
+04/01/2024, 8:07 am - Sneha: Thanks for the reminder!
+04/01/2024, 8:10 am - Priya: See you all there 😊
+04/01/2024, 9:00 am - Rohit: Anyone want coffee before class? ☕
+04/01/2024, 9:05 am - Arjun: Yes please! Meet at the cafeteria?
+04/01/2024, 9:07 am - Sneha: Joining! Give me 5 mins
+04/01/2024, 9:10 am - Priya: Can't today, have to meet professor. See you in class!
+04/01/2024, 10:00 am - Rohit: Lecture starting
+04/01/2024, 12:00 pm - Arjun: That lecture was amazing! Binary trees make so much sense now
+04/01/2024, 12:05 pm - Rohit: Yes! Professor explained it really well
+04/01/2024, 12:07 pm - Sneha: Agreed. The tree traversal animations helped a lot
+04/01/2024, 12:10 pm - Priya: Sorry I missed it, was discussing research paper with prof
+04/01/2024, 12:15 pm - Arjun: No worries, we'll share notes
+04/01/2024, 1:00 pm - Rohit: Win free iPhone now! Click here https://spam-link-prize.com/claim-now-free
+04/01/2024, 1:02 pm - Sneha: Rohit that is spam! Don't click anyone 🚫
+04/01/2024, 1:03 am - Arjun: Lol Rohit got hacked? 😂
+04/01/2024, 1:05 pm - Rohit: Haha no I was testing the spam filter for our project 😅
+04/01/2024, 1:07 pm - Priya: The spam link has been removed. Stay safe everyone!
+04/01/2024, 2:00 pm - Sneha: Check out this amazing sunset photo from yesterday https://instagram.com/sneha/sunset123
+04/01/2024, 2:05 pm - Arjun: Gorgeous! 😍
+04/01/2024, 2:07 pm - Rohit: That's a great shot Sneha
+04/01/2024, 2:10 pm - Priya: Beautiful 💕
+04/01/2024, 3:00 pm - Arjun: Who wants to form a study group for exams?
+04/01/2024, 3:05 pm - Priya: Yes! Great idea. Saturday evening?
+04/01/2024, 3:07 pm - Rohit: Works for me 👍
+04/01/2024, 3:10 pm - Sneha: Me too! Library at 4pm?
+04/01/2024, 3:12 pm - Arjun: Perfect! It's a date 📅
+04/01/2024, 4:00 pm - Rohit: I'm bored in the lab waiting for compilation to finish
+04/01/2024, 4:05 pm - Sneha: Same feeling when running ML training 😪
+04/01/2024, 4:07 pm - Arjun: There should be a progress bar that shows a puppy video instead of percentage 🐶
+04/01/2024, 4:10 pm - Priya: Hahaha that would be amazing 😂
+04/01/2024, 4:15 pm - Rohit: Someone make this app immediately!
+04/01/2024, 5:00 pm - Sneha: Anyone else feeling stressed about the upcoming exams?
+04/01/2024, 5:05 pm - Arjun: A little bit yes 😟
+04/01/2024, 5:07 pm - Rohit: Very stressed tbh 😩
+04/01/2024, 5:10 pm - Priya: We'll get through it together! Study group on Saturday will help
+04/01/2024, 5:12 pm - Sneha: You're right. Can't lose hope 💪
+04/01/2024, 6:00 pm - Arjun: <Media omitted>
+04/01/2024, 6:05 pm - Rohit: Hilarious meme 😂😂
+04/01/2024, 6:07 pm - Sneha: Too real for exam season 😭
+04/01/2024, 6:10 pm - Priya: Where do you guys find these memes? 😂
+04/01/2024, 7:00 pm - Rohit: URGENT: Win a lottery prize of ₹10 lakh! Click https://fake-lottery-win.com/lucky-draw to claim your prize now!
+04/01/2024, 7:02 pm - Sneha: That is definitely spam!!! Do NOT click 🚫🚫
+04/01/2024, 7:03 pm - Arjun: Who sent this? Delete it now!
+04/01/2024, 7:05 pm - Rohit: Oops that came from a spam bot testing. Deleting now sorry!
+04/01/2024, 7:07 pm - Priya: Please be careful with messages like these, phishing attacks are common
+04/01/2024, 8:00 pm - Sneha: Watching a movie tonight. Need to relax 🎬
+04/01/2024, 8:05 pm - Arjun: Which one?
+04/01/2024, 8:07 pm - Sneha: 3 Idiots! Classic rewatch 🎬
+04/01/2024, 8:10 pm - Rohit: Amazing choice! One of the best movies ever
+04/01/2024, 8:12 pm - Priya: I've watched it at least 10 times 😂
+04/01/2024, 8:15 pm - Arjun: Same! All is well 🤟
+05/01/2024, 8:00 am - Priya: Good morning! 🌅 Today is going to be a productive day
+05/01/2024, 8:05 am - Arjun: Morning Priya! Always positive ☀️
+05/01/2024, 8:07 am - Rohit: Morning! ☀️
+05/01/2024, 8:10 am - Sneha: Good morning! Ready to tackle the day 💪
+05/01/2024, 9:00 am - Arjun: Professor just cancelled today's lecture on short notice 😤
+05/01/2024, 9:05 am - Rohit: Really? Again?! 😩
+05/01/2024, 9:07 am - Sneha: This is so frustrating!
+05/01/2024, 9:10 am - Priya: Well at least we get extra study time
+05/01/2024, 9:12 am - Arjun: Silver lining from Priya as always 😄
+05/01/2024, 10:00 am - Rohit: Working in the library today. Very productive atmosphere
+05/01/2024, 10:05 am - Sneha: Same! Found a great corner spot with good wifi
+05/01/2024, 10:10 am - Priya: I'm working from home today, too comfortable maybe 😪
+05/01/2024, 10:12 am - Arjun: Don't fall asleep 😴
+05/01/2024, 10:15 am - Priya: The coffee is keeping me going ☕
+05/01/2024, 11:00 am - Arjun: Has anyone started the research paper for Dr. Sharma's class?
+05/01/2024, 11:05 am - Rohit: Not yet, it's due next week right?
+05/01/2024, 11:07 am - Sneha: Yes, March 15th. I've started the literature review
+05/01/2024, 11:10 am - Priya: I've been researching transformer models for my topic
+05/01/2024, 11:12 am - Arjun: Priya please adopt me as your student 😂🙏
+05/01/2024, 11:15 am - Priya: Hahaha I'll tutor you all on Saturday 😊
+05/01/2024, 12:00 pm - Rohit: Lunch time! Anyone want to try the new restaurant near college?
+05/01/2024, 12:05 pm - Sneha: Yes! Heard it's amazing
+05/01/2024, 12:07 pm - Arjun: Let's go! Which place?
+05/01/2024, 12:10 pm - Rohit: It's called Spice Garden, 5 min walk from main gate
+05/01/2024, 12:12 pm - Priya: I'll skip lunch out today, leftovers at home 😊
+05/01/2024, 12:15 pm - Arjun: Your loss! We'll bring you dessert
+05/01/2024, 1:00 pm - Arjun: Spice Garden is AMAZING 😋😋
+05/01/2024, 1:05 pm - Rohit: Best biryani I've had in months 🍚
+05/01/2024, 1:07 pm - Sneha: We're definitely coming back here
+05/01/2024, 1:10 pm - Priya: Now I'm jealous 😩 Next time I'm coming!
+05/01/2024, 2:00 pm - Sneha: <Media omitted>
+05/01/2024, 2:05 pm - Arjun: Is that the project dashboard? Looks good!
+05/01/2024, 2:07 pm - Sneha: Yes! Finally got the visualizations working
+05/01/2024, 2:10 pm - Rohit: The charts look professional
+05/01/2024, 2:12 pm - Priya: Great work Sneha! The color scheme is really nice 💕
+05/01/2024, 3:00 pm - Arjun: Anyone know a good YouTube channel for deep learning?
+05/01/2024, 3:05 pm - Priya: 3Blue1Brown and StatQuest are excellent
+05/01/2024, 3:07 pm - Rohit: Andrej Karpathy's channel is also amazing
+05/01/2024, 3:10 pm - Sneha: Sentdex is great for practical implementation
+05/01/2024, 3:12 pm - Arjun: Thanks! I have a lot of watching to do 😊
+05/01/2024, 4:00 pm - Rohit: Exam schedule released! 😰 First exam Jan 20th
+05/01/2024, 4:05 pm - Sneha: Oh wow that's soon! Which subject?
+05/01/2024, 4:07 pm - Rohit: Data Structures and Algorithms
+05/01/2024, 4:10 pm - Priya: We should start the study group earlier then. How about this Thursday?
+05/01/2024, 4:12 pm - Arjun: Good idea! Thursday evening works for me
+05/01/2024, 4:15 pm - Sneha: Thursday 5pm works
+05/01/2024, 4:17 pm - Rohit: Perfect! Library room 3
+05/01/2024, 5:00 pm - Sneha: Feeling really anxious about exams tbh
+05/01/2024, 5:05 pm - Priya: Understandable but you've been working hard. You'll do great! 💪
+05/01/2024, 5:07 pm - Arjun: We all have each other! Study group will be fun and productive
+05/01/2024, 5:10 pm - Rohit: Exactly. Together we pass! 🤝
+05/01/2024, 5:12 pm - Sneha: Thanks guys ❤️ you're the best
+05/01/2024, 6:00 pm - Arjun: <Media omitted>
+05/01/2024, 6:05 pm - Rohit: Haha that's so accurate 😂
+05/01/2024, 7:00 pm - Priya: Working on the ML project. The accuracy is now 86%!
+05/01/2024, 7:05 pm - Arjun: Amazing progress Priya!
+05/01/2024, 7:07 pm - Rohit: What model are you using?
+05/01/2024, 7:10 pm - Priya: Random Forest with feature engineering. Tuned hyperparameters using GridSearchCV
+05/01/2024, 7:12 pm - Sneha: Can you share the code? Would love to learn your approach
+05/01/2024, 7:15 pm - Priya: Of course! Will push to GitHub tonight
+05/01/2024, 7:17 pm - Arjun: You're amazing 🙌
+05/01/2024, 8:00 pm - Rohit: Cricket highlights are great today. India crushed it 🏏💥
+05/01/2024, 8:05 pm - Arjun: Saw the highlights! That six by Rohit Sharma was insane
+05/01/2024, 8:07 pm - Sneha: He shares my friend's name lol 😂
+05/01/2024, 8:10 pm - Rohit: I am Rohit Sharma 😂😂
+05/01/2024, 8:12 pm - Priya: You wish 😂
+05/01/2024, 9:00 pm - Sneha: Night everyone! Early study session tomorrow 🌙
+05/01/2024, 9:05 pm - Arjun: Night! Sleep well 😴
+05/01/2024, 9:07 pm - Rohit: Good night all! 🌙
+05/01/2024, 9:10 pm - Priya: Night! Rest well, big productive day tomorrow 😊
+06/01/2024, 8:00 am - Arjun: Happy Sunday!! No classes today 🎉
+06/01/2024, 8:05 am - Rohit: Best message of the week 😂
+06/01/2024, 8:10 am - Sneha: Sunday vibes ☕📱
+06/01/2024, 8:15 am - Priya: Enjoying a slow morning for once 🌞
+06/01/2024, 9:30 am - Arjun: Anyone interested in badminton this morning?
+06/01/2024, 9:35 am - Rohit: Yes! Been ages since I played
+06/01/2024, 9:37 am - Sneha: Count me in! College courts available?
+06/01/2024, 9:40 am - Arjun: Yes, booked for 11am
+06/01/2024, 9:42 am - Priya: I'll watch and cheer from the sidelines, too lazy today 😂
+06/01/2024, 10:00 am - Rohit: Fair enough Priya 😂
+06/01/2024, 12:00 pm - Sneha: That was SO much fun! We should do this every Sunday
+06/01/2024, 12:05 pm - Arjun: Absolutely! Great stress relief
+06/01/2024, 12:07 pm - Rohit: I lost badly though 😩
+06/01/2024, 12:10 pm - Priya: At least you had fun! That's what matters 🎉
+06/01/2024, 2:00 pm - Arjun: Now the Sunday afternoon guilt of not studying is setting in 😅
+06/01/2024, 2:05 pm - Rohit: Relatable content 😂
+06/01/2024, 2:07 pm - Sneha: Same! Opening books now
+06/01/2024, 2:10 pm - Priya: I've been studying since 1pm haha 📚
+06/01/2024, 2:12 pm - Arjun: Of course you have Priya 😂
+06/01/2024, 4:00 pm - Rohit: Coffee run, anyone want anything?
+06/01/2024, 4:02 pm - Sneha: Cappuccino please! ☕
+06/01/2024, 4:03 pm - Arjun: Same!
+06/01/2024, 4:05 pm - Priya: Green tea please 🍵
+06/01/2024, 5:00 pm - Rohit: Delivered! ☕🍵
+06/01/2024, 5:05 pm - Sneha: Thank you Rohit! You're the best ❤️
+06/01/2024, 5:07 pm - Arjun: Lifesaver! 🙏
+06/01/2024, 5:10 pm - Priya: Thank you! Just what I needed 😊
+06/01/2024, 7:00 pm - Arjun: Good study session today! Covered trees and graphs
+06/01/2024, 7:05 pm - Sneha: Made good progress on dynamic programming too
+06/01/2024, 7:07 pm - Rohit: Getting more confident about the exam now
+06/01/2024, 7:10 pm - Priya: That's the spirit! 💪
+06/01/2024, 9:00 pm - Arjun: Ending the day on a good note. Night all!
+06/01/2024, 9:02 pm - Rohit: Night! 😴
+06/01/2024, 9:04 pm - Sneha: Good night! 🌙
+06/01/2024, 9:06 pm - Priya: Night everyone! Great Sunday 🌙✨
+07/01/2024, 9:00 am - Rohit: WIN A FREE SAMSUNG GALAXY! LIMITED OFFER! Click https://free-phone-scam.xyz/win-now to claim URGENT
+07/01/2024, 9:02 am - Sneha: SPAM ALERT! Do not click this link ❌
+07/01/2024, 9:03 am - Arjun: Deleting this! Be careful everyone
+07/01/2024, 9:05 am - Priya: Everyone please ignore and report. Already reported this number
+07/01/2024, 9:07 am - Rohit: That was not from me! My number got used somehow. Report done
+07/01/2024, 10:00 am - Arjun: Monday morning energy 💪 New week new opportunities!
+07/01/2024, 10:05 am - Priya: Love this mindset Arjun! Let's make it count
+07/01/2024, 10:07 am - Sneha: Motivated! Starting with 2 hours of DSA revision
+07/01/2024, 10:10 am - Rohit: Let's go! Study group tonight still on?
+07/01/2024, 10:12 am - Arjun: Yes! Library at 5pm
+07/01/2024, 11:30 am - Sneha: <Media omitted>
+07/01/2024, 11:35 am - Priya: That infographic is really helpful!
+07/01/2024, 11:37 am - Arjun: Saving this for revision
+07/01/2024, 11:40 am - Rohit: Thanks for sharing Sneha
+07/01/2024, 1:00 pm - Rohit: Lunch was terrible today at canteen 😞
+07/01/2024, 1:05 pm - Arjun: Yeah the food quality dropped this week
+07/01/2024, 1:07 pm - Sneha: We should try tiffin service
+07/01/2024, 1:10 pm - Priya: I usually cook at home, saves money and healthier 🥗
+07/01/2024, 1:12 pm - Arjun: Teach us your ways Priya 🍳
+07/01/2024, 2:00 pm - Sneha: Quick poll: tabs or spaces? 😂
+07/01/2024, 2:02 pm - Rohit: SPACES all the way
+07/01/2024, 2:04 pm - Arjun: Tabs team here 🤘
+07/01/2024, 2:06 pm - Priya: Python enforces 4 spaces so... spaces 😊
+07/01/2024, 2:08 pm - Sneha: Wars have been fought over this 😂
+07/01/2024, 3:00 pm - Arjun: Anyone else feel like we're in a simulation sometimes?
+07/01/2024, 3:05 pm - Rohit: Definitely! Especially during bugs that fix themselves
+07/01/2024, 3:07 pm - Sneha: When the code works but you don't know why 😂
+07/01/2024, 3:10 pm - Priya: It's not a bug it's a feature 😂
+07/01/2024, 4:00 pm - Rohit: Heading to library for study group. Who's coming?
+07/01/2024, 4:05 pm - Arjun: On my way!
+07/01/2024, 4:07 pm - Sneha: 5 mins behind you
+07/01/2024, 4:10 pm - Priya: Already here! Got us a nice table 📚
+07/01/2024, 8:00 pm - Arjun: That study session was incredible! Covered so much
+07/01/2024, 8:05 pm - Rohit: Graphs and dynamic programming down ✅
+07/01/2024, 8:07 pm - Sneha: I feel so much better about the exam now!
+07/01/2024, 8:10 pm - Priya: Great teamwork everyone 🤝 We're going to do amazing
+07/01/2024, 9:00 pm - Arjun: Good night all! Big exam in 2 weeks 😬
+07/01/2024, 9:02 pm - Rohit: We got this! Night 🌙
+07/01/2024, 9:04 pm - Sneha: Night! 😴
+07/01/2024, 9:06 pm - Priya: Sweet dreams! Study hard tomorrow 📚🌙
